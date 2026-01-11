@@ -1,0 +1,8 @@
+# Config for HMRC FX Rate Downloader
+currencies:
+  - AUD
+  - CNY
+  - HKD
+  - USD
+
+hmrc_url: https://www.trade-tariff.service.gov.uk/exchange_rates/monthly
